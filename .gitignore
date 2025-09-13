@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.pth
+*.csv
+
+# Data
+data/
